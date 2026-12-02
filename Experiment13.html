@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Cards</title>
+
+    <style>
+
+        /* Applying box-sizing to all elements */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .card {
+            display: inline-block;
+            width: 250px;
+            height: 230px;
+            background-color: white;
+            border: 2px solid gray;
+            padding: 15px;
+            margin: 15px;
+            text-align: center;
+            vertical-align: top;
+        }
+
+        .card h2 {
+            color: darkblue;
+        }
+
+        .card p {
+            color: #333333;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            margin-top: 5px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products and Services</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Web Design</h2>
+            <p>Professional website designing service for businesses.</p>
+            <p class="price">₹1999</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="card">
+            <h2>Web Hosting</h2>
+            <p>Reliable hosting service for your websites.</p>
+            <p class="price">₹999</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="card">
+            <h2>SEO Service</h2>
+            <p>Improve your website visibility on search engines.</p>
+            <p class="price">₹1499</p>
+            <button>View Details</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Effects</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        /* Transform on image */
+        img {
+            width: 200px;
+            height: 150px;
+            transition: transform 1s;
+        }
+
+        img:hover {
+            transform: rotate(10deg) scale(1.1);
+        }
+
+        /* Button transition */
+        button {
+            padding: 10px 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: scale(1.2);
+        }
+
+        /* Card transition */
+        .card {
+            display: inline-block;
+            width: 200px;
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border: 1px solid gray;
+            transition: 0.5s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Keyframe animation */
+        .circle {
+            width: 50px;
+            height: 50px;
+            background-color: red;
+            border-radius: 50%;
+            margin: 30px auto;
+            animation: move 2s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-80px);
+            }
+
+            to {
+                transform: translateX(80px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transforms and Animations</h1>
+
+    <h2>1. Image Transform</h2>
+    <img src="image.jpg" alt="Nature photograph">
+
+    <h2>2. Button Transition</h2>
+    <button>Hover Over Me</button>
+
+    <h2>3. Card Transition</h2>
+
+    <div class="card">
+        <h3>Card 1</h3>
+        <p>This is the first card.</p>
+    </div>
+
+    <div class="card">
+        <h3>Card 2</h3>
+        <p>This is the second card.</p>
+    </div>
+
+    <h2>4. Keyframe Animation</h2>
+    <div class="circle"></div>
+
+</body>
+</html>

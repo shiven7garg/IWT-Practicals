@@ -1,0 +1,22 @@
+
+/* External CSS */
+
+body {
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+.external-text {
+    background-color: lightyellow;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+div {
+    margin: 15px;
+    padding: 10px;
+    color: brown;
+}

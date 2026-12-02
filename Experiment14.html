@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkred;
+        }
+
+        /* Flexbox Container */
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+        }
+
+        /* Food Cards */
+        .item {
+            background-color: white;
+            border: 1px solid gray;
+            padding: 15px;
+            width: 200px;
+            flex-grow: 1;
+            flex-shrink: 1;
+            flex-basis: 200px;
+            text-align: center;
+        }
+
+        .item h2 {
+            color: darkred;
+        }
+
+        .price {
+            color: green;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: darkred;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .item {
+                width: 100%;
+                max-width: 300px;
+                flex: none;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Food Menu</h1>
+
+    <div class="menu">
+
+        <div class="item">
+            <h2>Pizza</h2>
+            <p>Delicious cheese pizza with fresh toppings.</p>
+            <p class="price">₹199</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="item">
+            <h2>Burger</h2>
+            <p>Fresh burger with cheese and vegetables.</p>
+            <p class="price">₹99</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="item">
+            <h2>Pasta</h2>
+            <p>Creamy pasta with delicious sauce.</p>
+            <p class="price">₹149</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="item">
+            <h2>Sandwich</h2>
+            <p>Fresh sandwich with vegetables and cheese.</p>
+            <p class="price">₹79</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="item">
+            <h2>French Fries</h2>
+            <p>Crispy and freshly prepared french fries.</p>
+            <p class="price">₹89</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="item">
+            <h2>Cold Coffee</h2>
+            <p>Refreshing chilled coffee with milk.</p>
+            <p class="price">₹119</p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
